@@ -1,0 +1,1 @@
+{"version":3,"file":"limits.d.ts","sourceRoot":"","sources":["../../src/safety/limits.ts"],"names":[],"mappings":"AAAA;;;GAGG;AAEH,OAAO,KAAK,EAAE,YAAY,EAAE,MAAM,aAAa,CAAC;AAYhD,2EAA2E;AAC3E,eAAO,MAAM,iBAAiB,aAY5B,CAAC;AAEH,6EAA6E;AAC7E,eAAO,MAAM,YAAY,MAAM,CAAC;AAEhC,6CAA6C;AAC7C,eAAO,MAAM,oBAAoB,QAA6D,CAAC;AA2B/F;;GAEG;AACH,wBAAgB,UAAU,IAAI,YAAY,CASzC"}
